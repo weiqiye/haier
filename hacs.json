@@ -1,4 +1,1 @@
-{
-  "name": "Haier",
-  "render_readme": true
-}
+{\n  "name": "Haier",\n  "homeassistant": "2026.12.0",\n  "content_in_root": false,\n  "render_readme": true\n}\n
